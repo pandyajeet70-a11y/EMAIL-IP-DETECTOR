@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPDetect Pro - Advanced Email IP Tracer & Location Tool</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" class="logo-icon">
+                    <circle cx="20" cy="20" r="18" fill="#0088cc" opacity="0.2"/>
+                    <path d="M20 8C14 8 10 12 10 20C10 28 14 32 20 32C26 32 30 28 30 20C30 12 26 8 20 8Z" fill="#0088cc"/>
+                    <text x="20" y="24" font-size="12" font-weight="bold" fill="white" text-anchor="middle">IP</text>
+                </svg>
+                <span>IPDetect Pro</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#tools" class="nav-link">Features</a>
+                <a href="#lookup" class="nav-link">Trace IP</a>
+                <a href="#whois" class="nav-link">Whois Info</a>
+            </nav>
+            <div class="theme-toggle">
+                <button class="theme-btn" id="themeBtn">🌙</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <div class="content-wrapper">
+                <!-- Left Section -->
+                <section class="analyzer-section">
+                    <h1 class="title">IPDetect Pro</h1>
+                    <p class="subtitle">Professional Email IP Tracing & Geolocation Tool - Track sender IP addresses and get detailed location intelligence with automatic threat detection.</p>
+                    
+                    <div class="instructions">
+                        <p><strong>🔍 Paste Email Headers Below to Extract IP Information</strong></p>
+                    </div>
+
+                    <form id="analyzerForm">
+                        <textarea 
+                            id="emailHeader" 
+                            class="email-header-input" 
+                            placeholder="Paste email header here..."
+                            rows="15"
+                        ></textarea>
+                        
+                        <button type="submit" class="analyze-btn">🚀 Analyze & Trace IP</button>
+                    </form>
+
+                    <!-- Results Section -->
+                    <div id="resultsSection" class="results-section" style="display: none;">
+                        <h2>Analysis Results</h2>
+                        <div id="resultsContent" class="results-grid"></div>
+                    </div>
+                </section>
+
+                <!-- Right Section - Info Card & History -->
+                <aside class="sidebar">
+                    <!-- Info Card -->
+                    <div class="info-card">
+                        <h3>🎯 Why IPDetect Pro?</h3>
+                        <ul>
+                            <li>✓ Real-time IP extraction from headers</li>
+                            <li>✓ Precise geolocation mapping</li>
+                            <li>✓ IP reputation checking</li>
+                            <li>✓ Automatic threat detection & scoring</li>
+                            <li>✓ Email authentication verification (SPF/DKIM/DMARC)</li>
+                            <li>✓ Detect spoofing & fraud attempts</li>
+                            <li>✓ 100% Free & Anonymous</li>
+                        </ul>
+                    </div>
+
+                    <!-- History Section -->
+                    <div class="history-card">
+                        <div class="history-header">
+                            <h3>📋 Search History</h3>
+                            <button class="clear-history-btn" id="clearHistoryBtn" title="Clear all history">🗑️</button>
+                        </div>
+                        <div id="historyList" class="history-list">
+                            <p class="no-history">No searches yet</p>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 IPDetect Pro. Crafted with precision for IP intelligence.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
